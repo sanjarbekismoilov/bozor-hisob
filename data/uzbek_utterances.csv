@@ -1,0 +1,151 @@
+utterance_id,tier,text,expected_action,expected_product,expected_qty_kg,expected_amount_uzs,source_type,date_captured,notes
+U001,clean_latin,"1.5 kilo uzum 45 mingga sotdim",sale,uzum,1.5,45000,author_constructed_synthetic,2026-12-17,decimal kg with ming
+U002,clean_latin,"2 kg olma 32 mingga sotdim",sale,olma,2.0,32000,author_constructed_synthetic,2026-12-17,integer kg with ming
+U003,clean_latin,"500 gramm mayiz 28 mingga sotdim",sale,mayiz,0.5,28000,author_constructed_synthetic,2026-12-17,gram to kg conversion
+U004,clean_latin,"3 kilo anor 72 mingga sotdim",sale,anor,3.0,72000,author_constructed_synthetic,2026-12-17,standard sale
+U005,clean_latin,"1 kilo gilos 38 mingga sotdim",sale,gilos,1.0,38000,author_constructed_synthetic,2026-12-17,standard sale
+U006,clean_latin,"2.5 kg uzum 68000 so'mga sotdim",sale,uzum,2.5,68000,author_constructed_synthetic,2026-12-17,explicit UZS amount
+U007,clean_latin,"750 g gilos 27 mingga sotdim",sale,gilos,0.75,27000,author_constructed_synthetic,2026-12-17,gram unit short g
+U008,clean_latin,"4 kilo olma 60000 so'mga sotdim",sale,olma,4.0,60000,author_constructed_synthetic,2026-12-17,explicit UZS amount
+U009,clean_latin,"1.2 kg mayiz 66 mingga sotdim",sale,mayiz,1.2,66000,author_constructed_synthetic,2026-12-17,decimal kg
+U010,clean_latin,"2 kilo anor 48 mingga sotdim",sale,anor,2.0,48000,author_constructed_synthetic,2026-12-17,standard sale
+U011,clean_latin,"500 gr uzum 14 mingga sotdim",sale,uzum,0.5,14000,author_constructed_synthetic,2026-12-17,gram unit gr
+U012,clean_latin,"3.5 kilo olma 52 mingga sotdim",sale,olma,3.5,52000,author_constructed_synthetic,2026-12-17,decimal kg
+U013,clean_latin,"250 gramm mayiz 15 mingga sotdim",sale,mayiz,0.25,15000,author_constructed_synthetic,2026-12-17,quarter kg in grams
+U014,clean_latin,"1.5 kg gilos 55 mingga sotdim",sale,gilos,1.5,55000,author_constructed_synthetic,2026-12-17,decimal kg
+U015,clean_latin,"5 kilo anor 115 mingga sotdim",sale,anor,5.0,115000,author_constructed_synthetic,2026-12-17,bulk sale
+U016,clean_latin,"2 kg uzum 54 mingga sotdim",sale,uzum,2.0,54000,author_constructed_synthetic,2026-12-17,standard sale
+U017,clean_latin,"1 kg mayiz 52000 so'mga sotdim",sale,mayiz,1.0,52000,author_constructed_synthetic,2026-12-17,explicit UZS amount
+U018,clean_latin,"3 kg olma 45 mingga sotdim",sale,olma,3.0,45000,author_constructed_synthetic,2026-12-17,standard sale
+U019,clean_latin,"600 gramm gilos 22 mingga sotdim",sale,gilos,0.6,22000,author_constructed_synthetic,2026-12-17,grams to kg
+U020,clean_latin,"1.5 kilo anor 35 mingga sotdim",sale,anor,1.5,35000,author_constructed_synthetic,2026-12-17,decimal kg
+U021,clean_latin,"uzum 2 kilo 56 mingga sotdim",sale,uzum,2.0,56000,author_constructed_synthetic,2026-12-17,product-first order
+U022,clean_latin,"olma 5 kg 70 mingga sotdim",sale,olma,5.0,70000,author_constructed_synthetic,2026-12-17,product-first order
+U023,clean_latin,"mayiz 500 gramm 27 mingga sotdim",sale,mayiz,0.5,27000,author_constructed_synthetic,2026-12-17,product-first order
+U024,clean_latin,"anor 2.5 kilo 58 mingga sotdim",sale,anor,2.5,58000,author_constructed_synthetic,2026-12-17,product-first order
+U025,clean_latin,"gilos 2 kilo 74 mingga sotdim",sale,gilos,2.0,74000,author_constructed_synthetic,2026-12-17,product-first order
+U026,clean_latin,"4 kg uzum 104 mingga sotdim",sale,uzum,4.0,104000,author_constructed_synthetic,2026-12-17,negotiated discount
+U027,clean_latin,"1.5 kg mayiz 78 mingga sotdim",sale,mayiz,1.5,78000,author_constructed_synthetic,2026-12-17,standard sale
+U028,clean_latin,"800 gramm olma 12 mingga sotdim",sale,olma,0.8,12000,author_constructed_synthetic,2026-12-17,grams to kg
+U029,clean_latin,"3 kilo gilos 108 mingga sotdim",sale,gilos,3.0,108000,author_constructed_synthetic,2026-12-17,standard sale
+U030,clean_latin,"1 kg anor 24000 so'mga sotdim",sale,anor,1.0,24000,author_constructed_synthetic,2026-12-17,explicit UZS amount
+U031,clean_latin,"2 kilo uzum chiridi",spoilage,uzum,2.0,0,author_constructed_synthetic,2026-12-17,spoilage kg
+U032,clean_latin,"1.5 kg olma chiridi",spoilage,olma,1.5,0,author_constructed_synthetic,2026-12-17,spoilage decimal kg
+U033,clean_latin,"500 gramm gilos chiridi",spoilage,gilos,0.5,0,author_constructed_synthetic,2026-12-17,spoilage grams
+U034,clean_latin,"1 kilo anor chiridi",spoilage,anor,1.0,0,author_constructed_synthetic,2026-12-17,spoilage kg
+U035,clean_latin,"300 gramm mayiz buzildi",spoilage,mayiz,0.3,0,author_constructed_synthetic,2026-12-17,spoilage verb buzildi
+U036,clean_latin,"2.5 kg uzum aynidi",spoilage,uzum,2.5,0,author_constructed_synthetic,2026-12-17,spoilage verb aynidi
+U037,clean_latin,"3 kilo olma chiridi",spoilage,olma,3.0,0,author_constructed_synthetic,2026-12-17,spoilage kg
+U038,clean_latin,"750 gramm gilos aynidi",spoilage,gilos,0.75,0,author_constructed_synthetic,2026-12-17,spoilage grams
+U039,clean_latin,"1.5 kilo anor buzildi",spoilage,anor,1.5,0,author_constructed_synthetic,2026-12-17,spoilage verb buzildi
+U040,clean_latin,"uzum 1 kilo chiridi",spoilage,uzum,1.0,0,author_constructed_synthetic,2026-12-17,product-first spoilage
+U041,clean_latin,"olma 2 kg chiridi",spoilage,olma,2.0,0,author_constructed_synthetic,2026-12-17,product-first spoilage
+U042,clean_latin,"gilos 400 gramm chiridi",spoilage,gilos,0.4,0,author_constructed_synthetic,2026-12-17,product-first spoilage
+U043,clean_latin,"10 kilo uzum 200 mingga olib keldim",restock,uzum,10.0,200000,author_constructed_synthetic,2026-12-17,restock batch
+U044,clean_latin,"15 kg olma 180 mingga olib keldim",restock,olma,15.0,180000,author_constructed_synthetic,2026-12-17,restock batch
+U045,clean_latin,"5 kilo mayiz 210 mingga keldi",restock,mayiz,5.0,210000,author_constructed_synthetic,2026-12-17,restock verb keldi
+U046,clean_latin,"8 kg gilos 224 mingga olib keldim",restock,gilos,8.0,224000,author_constructed_synthetic,2026-12-17,restock batch
+U047,clean_latin,"salom aka yaxshimisiz",invalid,,,0,author_constructed_synthetic,2026-12-17,greeting chatter
+U048,clean_latin,"uzum qancha turadi",invalid,,,0,author_constructed_synthetic,2026-12-17,customer price question
+U049,clean_latin,"bugun bozor yaxshi yurdi",invalid,,,0,author_constructed_synthetic,2026-12-17,general remark
+U050,clean_latin,"olma juda shirin ekan",invalid,,,0,author_constructed_synthetic,2026-12-17,comment without transaction
+U051,cyrillic_and_colloquial,"2 кило узум 55 мингга сотдим",sale,uzum,2.0,55000,author_constructed_synthetic,2026-12-17,Cyrillic standard sale
+U052,cyrillic_and_colloquial,"1.5 кило олма 24 мингга бердим",sale,olma,1.5,24000,author_constructed_synthetic,2026-12-17,Cyrillic verb berdim
+U053,cyrillic_and_colloquial,"500 грамм майиз 29 мингга сотдим",sale,mayiz,0.5,29000,author_constructed_synthetic,2026-12-17,Cyrillic grams
+U054,cyrillic_and_colloquial,"3 кило анор 70 мингга кетди",sale,anor,3.0,70000,author_constructed_synthetic,2026-12-17,Cyrillic colloquial ketdi
+U055,cyrillic_and_colloquial,"2 кг гилос 76 мингга сотдим",sale,gilos,2.0,76000,author_constructed_synthetic,2026-12-17,Cyrillic kg
+U056,cyrillic_and_colloquial,"bir yarim kilo uzum qirq besh mingga sotdim",sale,uzum,1.5,45000,author_constructed_synthetic,2026-12-17,spoken Uzbek numerals
+U057,cyrillic_and_colloquial,"yarim kilo mayiz yigirma sakkiz mingga berdim",sale,mayiz,0.5,28000,author_constructed_synthetic,2026-12-17,spoken half kilo + numerals
+U058,cyrillic_and_colloquial,"ikki kilo olma o'ttiz ikki mingga sotdim",sale,olma,2.0,32000,author_constructed_synthetic,2026-12-17,spoken numerals with apostrophe
+U059,cyrillic_and_colloquial,"uch kilo anor yetmish besh mingga ketdi",sale,anor,3.0,75000,author_constructed_synthetic,2026-12-17,spoken numerals + ketdi
+U060,cyrillic_and_colloquial,"besh yuz gramm gilos yigirma mingga berdim",sale,gilos,0.5,20000,author_constructed_synthetic,2026-12-17,spoken grams + numerals
+U061,cyrillic_and_colloquial,"ikki yarim kilo uzum oltmish besh mingga sotdim",sale,uzum,2.5,65000,author_constructed_synthetic,2026-12-17,spoken 2.5 kg + 65k
+U062,cyrillic_and_colloquial,"to'rt kilo olma ellik olti mingga berdim",sale,olma,4.0,56000,author_constructed_synthetic,2026-12-17,spoken 4 kg + 56k
+U063,cyrillic_and_colloquial,"bir kilo mayiz ellik besh mingga sotdim",sale,mayiz,1.0,55000,author_constructed_synthetic,2026-12-17,spoken 1 kg + 55k
+U064,cyrillic_and_colloquial,"bir yarim kilo anor o'ttiz olti mingga sotdim",sale,anor,1.5,36000,author_constructed_synthetic,2026-12-17,spoken 1.5 kg + 36k
+U065,cyrillic_and_colloquial,"bir kilo gilos o'ttiz to'qqiz mingga ketdi",sale,gilos,1.0,39000,author_constructed_synthetic,2026-12-17,spoken 1 kg + 39k
+U066,cyrillic_and_colloquial,"узумдан 2,5 кило 65 мингга бердим",sale,uzum,2.5,65000,author_constructed_synthetic,2026-12-17,Cyrillic suffix -dan + comma decimal
+U067,cyrillic_and_colloquial,"олмани 3 кило 44 мингга сотдим",sale,olma,3.0,44000,author_constructed_synthetic,2026-12-17,Cyrillic accusative -ni
+U068,cyrillic_and_colloquial,"майиздан ярим кило 30 мингга кетди",sale,mayiz,0.5,30000,author_constructed_synthetic,2026-12-17,Cyrillic spoken half
+U069,cyrillic_and_colloquial,"анордан 1,5 кило 34 мингга бердим",sale,anor,1.5,34000,author_constructed_synthetic,2026-12-17,Cyrillic comma decimal
+U070,cyrillic_and_colloquial,"гилосдан бир ярим кило 56 мингга сотдим",sale,gilos,1.5,56000,author_constructed_synthetic,2026-12-17,Cyrillic spoken 1.5
+U071,cyrillic_and_colloquial,"uzumdan uch kilo sakson mingga berdim",sale,uzum,3.0,80000,author_constructed_synthetic,2026-12-17,Latin suffix -dan + spoken numerals
+U072,cyrillic_and_colloquial,"olmadan besh kilo yetmish mingga sotdim",sale,olma,5.0,70000,author_constructed_synthetic,2026-12-17,spoken 5 kg + 70k
+U073,cyrillic_and_colloquial,"chorak kilo mayiz o'n besh mingga berdim",sale,mayiz,0.25,15000,author_constructed_synthetic,2026-12-17,spoken quarter kilo chorak
+U074,cyrillic_and_colloquial,"ikki kilo anor qirq olti ming so'mga sotdim",sale,anor,2.0,46000,author_constructed_synthetic,2026-12-17,spoken numerals + som
+U075,cyrillic_and_colloquial,"yarim kilo gilos o'n to'qqiz mingga ketdi",sale,gilos,0.5,19000,author_constructed_synthetic,2026-12-17,spoken half + 19k
+U076,cyrillic_and_colloquial,"2,5 kilo uzum 67 mingga berdim",sale,uzum,2.5,67000,author_constructed_synthetic,2026-12-17,comma decimal Latin
+U077,cyrillic_and_colloquial,"1,5 kg mayiz 80 mingga ketdi",sale,mayiz,1.5,80000,author_constructed_synthetic,2026-12-17,comma decimal + ketdi
+U078,cyrillic_and_colloquial,"uch yarim kilo meva ellik mingga berdim",sale,olma,3.5,50000,author_constructed_synthetic,2026-12-17,ambiguous generic word meva instead of specific product (hard edge case)
+U079,cyrillic_and_colloquial,"to'rt kilo anor to'qson berdim",sale,anor,4.0,90000,author_constructed_synthetic,2026-12-17,omitted currency word ming in hurried speech (hard edge case)
+U080,cyrillic_and_colloquial,"ikki kilo gilos yetmish ikki mingga berdim",sale,gilos,2.0,72000,author_constructed_synthetic,2026-12-17,spoken 2 kg + 72k
+U081,cyrillic_and_colloquial,"2 кило узум чириди",spoilage,uzum,2.0,0,author_constructed_synthetic,2026-12-17,Cyrillic spoilage
+U082,cyrillic_and_colloquial,"бир ярим кило олма айниди",spoilage,olma,1.5,0,author_constructed_synthetic,2026-12-17,Cyrillic spoken spoilage
+U083,cyrillic_and_colloquial,"ярим кило гилос бузилди",spoilage,gilos,0.5,0,author_constructed_synthetic,2026-12-17,Cyrillic half kg spoilage
+U084,cyrillic_and_colloquial,"ikki kilo anor tashladim",spoilage,anor,2.0,0,author_constructed_synthetic,2026-12-17,colloquial verb tashladim
+U085,cyrillic_and_colloquial,"yarim kilo uzum chirib ketdi",spoilage,uzum,0.5,0,author_constructed_synthetic,2026-12-17,spoken half + chirib ketdi
+U086,cyrillic_and_colloquial,"uch kilo olma yaroqsiz bo'ldi",spoilage,olma,3.0,0,author_constructed_synthetic,2026-12-17,spoilage phrase yaroqsiz
+U087,cyrillic_and_colloquial,"besh yuz gramm mayiz buzildi",spoilage,mayiz,0.5,0,author_constructed_synthetic,2026-12-17,spoken grams spoilage
+U088,cyrillic_and_colloquial,"bir kilo gilos tashladim",spoilage,gilos,1.0,0,author_constructed_synthetic,2026-12-17,spoken kg + tashladim
+U089,cyrillic_and_colloquial,"1,5 кило анор чириди",spoilage,anor,1.5,0,author_constructed_synthetic,2026-12-17,Cyrillic comma spoilage
+U090,cyrillic_and_colloquial,"узумдан 1 кило айниди",spoilage,uzum,1.0,0,author_constructed_synthetic,2026-12-17,Cyrillic suffix spoilage
+U091,cyrillic_and_colloquial,"bir yarim kilo olma chiridi",spoilage,olma,1.5,0,author_constructed_synthetic,2026-12-17,spoken 1.5 kg spoilage
+U092,cyrillic_and_colloquial,"ikkita yarim emas bir kilo gilos chiridi",spoilage,gilos,1.0,0,author_constructed_synthetic,2026-12-17,self-correction spoken spoilage
+U093,cyrillic_and_colloquial,"10 кило узум 195 мингга олиб келдим",restock,uzum,10.0,195000,author_constructed_synthetic,2026-12-17,Cyrillic restock
+U094,cyrillic_and_colloquial,"o'n kilo olma bir yuz yigirma mingga keldi",restock,olma,10.0,120000,author_constructed_synthetic,2026-12-17,spoken numerals restock
+U095,cyrillic_and_colloquial,"besh kilo anor to'qson mingga kirim qildim",restock,anor,5.0,90000,author_constructed_synthetic,2026-12-17,restock kirim
+U096,cyrillic_and_colloquial,"6 кило гилос 168 мингга келди",restock,gilos,6.0,168000,author_constructed_synthetic,2026-12-17,Cyrillic restock
+U097,cyrillic_and_colloquial,"ака нархи неча пул",invalid,,,0,author_constructed_synthetic,2026-12-17,Cyrillic price question
+U098,cyrillic_and_colloquial,"mayizdan biroz tortib beringchi",invalid,,,0,author_constructed_synthetic,2026-12-17,request without quantity or price
+U099,cyrillic_and_colloquial,"rahmat aka sog' bo'ling",invalid,,,0,author_constructed_synthetic,2026-12-17,polite farewell
+U100,cyrillic_and_colloquial,"kechqurun bozor yopiladi",invalid,,,0,author_constructed_synthetic,2026-12-17,non-transaction remark
+U101,simulated_asr_noise,"1 5 kilo uzim 45 mingga sotdim",sale,uzum,1.5,45000,author_constructed_synthetic,2026-12-17,split decimal + product typo uzim
+U102,simulated_asr_noise,"2 kilo ozum 52 ming sotdim aka",sale,uzum,2.0,52000,author_constructed_synthetic,2026-12-17,typo ozum + filler aka
+U103,simulated_asr_noise,"500 gram maiz 28 mingga berdim",sale,mayiz,0.5,28000,author_constructed_synthetic,2026-12-17,typo gram + maiz
+U104,simulated_asr_noise,"3 kilo olmaa 45 mingga sotdim",sale,olma,3.0,45000,author_constructed_synthetic,2026-12-17,stretched vowel olmaa
+U105,simulated_asr_noise,"2 kilo anoor 48 mingga sotdim",sale,anor,2.0,48000,author_constructed_synthetic,2026-12-17,stretched vowel anoor
+U106,simulated_asr_noise,"1 5 kilo gelos 54 mingga sotdim",sale,gilos,1.5,54000,author_constructed_synthetic,2026-12-17,split decimal + typo gelos
+U107,simulated_asr_noise,"bir yarim kilo uzim qirq besh ming sotdim",sale,uzum,1.5,45000,author_constructed_synthetic,2026-12-17,spoken numerals + typo uzim
+U108,simulated_asr_noise,"mana 2 kilo alma 30 mingga berdim",sale,olma,2.0,30000,author_constructed_synthetic,2026-12-17,filler mana + typo alma
+U109,simulated_asr_noise,"hozir 1 kilo mayis 54 mingga ketdi",sale,mayiz,1.0,54000,author_constructed_synthetic,2026-12-17,filler hozir + typo mayis
+U110,simulated_asr_noise,"2 5 kilo anar 58 mingga sotdim",sale,anor,2.5,58000,author_constructed_synthetic,2026-12-17,split decimal + typo anar
+U111,simulated_asr_noise,"500 gr gelos 19 000 somga sotdim",sale,gilos,0.5,19000,author_constructed_synthetic,2026-12-17,space-separated UZS + missing apostrophe
+U112,simulated_asr_noise,"3 kilo uzum 78 000 som sotdim",sale,uzum,3.0,78000,author_constructed_synthetic,2026-12-17,space-separated UZS
+U113,simulated_asr_noise,"on besh yuz emas 1 5 kg olma 22 ming berdim",sale,olma,1.5,22000,author_constructed_synthetic,2026-12-17,ASR self-correction + split decimal
+U114,simulated_asr_noise,"xop 1 kilo magiz 55 mingga sotdim",sale,mayiz,1.0,55000,author_constructed_synthetic,2026-12-17,missing apostrophe xop + dialect magiz
+U115,simulated_asr_noise,"ikki kilo olma ottiz mingga sotdim",sale,olma,2.0,30000,author_constructed_synthetic,2026-12-17,missing apostrophe ottiz
+U116,simulated_asr_noise,"tort kilo anor toqson ikki mingga berdim",sale,anor,4.0,92000,author_constructed_synthetic,2026-12-17,missing apostrophes tort/toqson
+U117,simulated_asr_noise,"yarim kilo gelos on sakkiz mingga sotdim",sale,gilos,0.5,18000,author_constructed_synthetic,2026-12-17,missing apostrophe on + typo gelos
+U118,simulated_asr_noise,"2 kilo uzumm 50 mingga berdim",sale,uzum,2.0,50000,author_constructed_synthetic,2026-12-17,doubled consonant uzumm
+U119,simulated_asr_noise,"750 gram uzim 21 mingga ketdi",sale,uzum,0.75,21000,author_constructed_synthetic,2026-12-17,gram + typo uzim
+U120,simulated_asr_noise,"4 kilo olmo 58 mingga sotdim",sale,olma,4.0,58000,author_constructed_synthetic,2026-12-17,vowel swap olmo
+U121,simulated_asr_noise,"1 2 kilo maiz 64 mingga sotdim",sale,mayiz,1.2,64000,author_constructed_synthetic,2026-12-17,split decimal + typo maiz
+U122,simulated_asr_noise,"3 kilo anorr 69 000 somga berdim",sale,anor,3.0,69000,author_constructed_synthetic,2026-12-17,typo anorr + space-separated UZS
+U123,simulated_asr_noise,"2 kilo gel 74 mingga sotdim",sale,gilos,2.0,74000,author_constructed_synthetic,2026-12-17,severely truncated ASR product word gel (hard ASR failure)
+U124,simulated_asr_noise,"bir kilo uzim yigirma sakkiz berdim",sale,uzum,1.0,28000,author_constructed_synthetic,2026-12-17,dropped currency keyword ming in noisy ASR (hard ASR failure)
+U125,simulated_asr_noise,"500 olmaa 8 mingga sotdim",sale,olma,0.5,8000,author_constructed_synthetic,2026-12-17,dropped weight unit gramm in noisy ASR (hard ASR failure)
+U126,simulated_asr_noise,"250 gram mayis 14 mingga qoldi",sale,mayiz,0.25,14000,author_constructed_synthetic,2026-12-17,misheard action verb qoldi instead of sotdim (hard ASR failure)
+U127,simulated_asr_noise,"1 5 anar 36 mingga sotdim",sale,anor,1.5,36000,author_constructed_synthetic,2026-12-17,dropped weight unit kilo in noisy ASR (hard ASR failure)
+U128,simulated_asr_noise,"600 gram meva 23 mingga berdim",sale,gilos,0.6,23000,author_constructed_synthetic,2026-12-17,ASR substituted generic meva for gilos (hard ASR failure)
+U129,simulated_asr_noise,"3 5 kilo uzb 91 mingga sotdim",sale,uzum,3.5,91000,author_constructed_synthetic,2026-12-17,heavily corrupted ASR token uzb for uzum (hard ASR failure)
+U130,simulated_asr_noise,"aka 2 kilo alma 28 sotdim",sale,olma,2.0,28000,author_constructed_synthetic,2026-12-17,dropped currency unit ming/som in noisy ASR (hard ASR failure)
+U131,simulated_asr_noise,"2 kilo uzim cheridi",spoilage,uzum,2.0,0,author_constructed_synthetic,2026-12-17,ASR typos uzim + cheridi
+U132,simulated_asr_noise,"1 5 kilo alma chirdi",spoilage,olma,1.5,0,author_constructed_synthetic,2026-12-17,split decimal + alma + chirdi
+U133,simulated_asr_noise,"500 gram gelos aynedi",spoilage,gilos,0.5,0,author_constructed_synthetic,2026-12-17,gram + gelos + aynedi
+U134,simulated_asr_noise,"1 kilo anar buzldi",spoilage,anor,1.0,0,author_constructed_synthetic,2026-12-17,typo anar + buzldi
+U135,simulated_asr_noise,"300 gram maiz chirdi",spoilage,mayiz,0.3,0,author_constructed_synthetic,2026-12-17,gram + maiz + chirdi
+U136,simulated_asr_noise,"aka 2 kilo ozum tashladim",spoilage,uzum,2.0,0,author_constructed_synthetic,2026-12-17,filler + ozum + tashladim
+U137,simulated_asr_noise,"2 5 kilo olmaa cheridi",spoilage,olma,2.5,0,author_constructed_synthetic,2026-12-17,split decimal + olmaa + cheridi
+U138,simulated_asr_noise,"yarim kilo giloos aynedi",spoilage,gilos,0.5,0,author_constructed_synthetic,2026-12-17,spoken half + giloos + aynedi
+U139,simulated_asr_noise,"1 5 kilo anoor buzldi",spoilage,anor,1.5,0,author_constructed_synthetic,2026-12-17,split decimal + anoor + buzldi
+U140,simulated_asr_noise,"bir kilo uzumm cheridi",spoilage,uzum,1.0,0,author_constructed_synthetic,2026-12-17,spoken 1 + uzumm + cheridi
+U141,simulated_asr_noise,"800 gram olmo chirdi",spoilage,olma,0.8,0,author_constructed_synthetic,2026-12-17,gram + olmo + chirdi
+U142,simulated_asr_noise,"400 gram gelos tashladim",spoilage,gilos,0.4,0,author_constructed_synthetic,2026-12-17,gram + gelos + tashladim
+U143,simulated_asr_noise,"10 kilo uzim 200 mingga ob keldim",restock,uzum,10.0,200000,author_constructed_synthetic,2026-12-17,colloquial contraction ob keldim + typo uzim
+U144,simulated_asr_noise,"12 kilo alma 144 000 somga keldi",restock,olma,12.0,144000,author_constructed_synthetic,2026-12-17,typo alma + spaced UZS
+U145,simulated_asr_noise,"5 kilo maiz 210 mingga ob keldim",restock,mayiz,5.0,210000,author_constructed_synthetic,2026-12-17,typo maiz + ob keldim
+U146,simulated_asr_noise,"8 kilo anar 144 mingga kirim qildim",restock,anor,8.0,144000,author_constructed_synthetic,2026-12-17,typo anar + kirim
+U147,simulated_asr_noise,"allo eshitilyaptimi",invalid,,,0,author_constructed_synthetic,2026-12-17,mic check chatter
+U148,simulated_asr_noise,"uzim necha puldan aka",invalid,,,0,author_constructed_synthetic,2026-12-17,noisy price question
+U149,simulated_asr_noise,"sotdim lekin qancha edi",invalid,,,0,author_constructed_synthetic,2026-12-17,incomplete utterance missing product and qty
+U150,simulated_asr_noise,"hmm mayli keyin yozaman",invalid,,,0,author_constructed_synthetic,2026-12-17,hesitation non-transaction

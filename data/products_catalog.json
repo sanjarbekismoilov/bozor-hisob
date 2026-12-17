@@ -1,0 +1,62 @@
+{
+  "metadata": {
+    "dataset_name": "Bozor Hisob Produce Catalog",
+    "source_type": "author_constructed_domain_reference",
+    "date_captured": "2026-12-17",
+    "currency": "UZS",
+    "weight_unit": "kg",
+    "notes": "Reference perishable produce items for small open-air market stalls in Uzbekistan. Default purchase and ceiling prices represent realistic local market ranges for simulation and prototype defaults."
+  },
+  "products": [
+    {
+      "id": "uzum",
+      "name_uz": "Uzum",
+      "name_uz_cyr": "Узум",
+      "name_en": "Grapes",
+      "default_batch_kg": 20.0,
+      "default_purchase_price_uzs": 20000,
+      "default_market_ceiling_uzs": 30000,
+      "aliases": ["uzum", "uzumi", "uzumdan", "uzumni", "uzumga", "uzim", "ozum", "uzumm"]
+    },
+    {
+      "id": "mayiz",
+      "name_uz": "Mayiz",
+      "name_uz_cyr": "Майиз",
+      "name_en": "Raisins",
+      "default_batch_kg": 10.0,
+      "default_purchase_price_uzs": 42000,
+      "default_market_ceiling_uzs": 60000,
+      "aliases": ["mayiz", "mayizi", "mayizdan", "mayizni", "maiz", "mayis", "magiz", "mayez"]
+    },
+    {
+      "id": "olma",
+      "name_uz": "Olma",
+      "name_uz_cyr": "Олма",
+      "name_en": "Apples",
+      "default_batch_kg": 30.0,
+      "default_purchase_price_uzs": 12000,
+      "default_market_ceiling_uzs": 18000,
+      "aliases": ["olma", "olmasi", "olmadan", "olmani", "olmaa", "alma", "olmo"]
+    },
+    {
+      "id": "anor",
+      "name_uz": "Anor",
+      "name_uz_cyr": "Анор",
+      "name_en": "Pomegranates",
+      "default_batch_kg": 20.0,
+      "default_purchase_price_uzs": 18000,
+      "default_market_ceiling_uzs": 27000,
+      "aliases": ["anor", "anori", "anordan", "anorni", "anoor", "anar", "anorr"]
+    },
+    {
+      "id": "gilos",
+      "name_uz": "Gilos",
+      "name_uz_cyr": "Гилос",
+      "name_en": "Cherries",
+      "default_batch_kg": 15.0,
+      "default_purchase_price_uzs": 28000,
+      "default_market_ceiling_uzs": 42000,
+      "aliases": ["gilos", "gilosi", "gilosdan", "gilosni", "gelos", "giloos", "gilo"]
+    }
+  ]
+}

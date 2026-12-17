@@ -1,0 +1,364 @@
+{
+  "metadata": {
+    "dataset_name": "Bozor Hisob Controlled Trading-Day Scenarios",
+    "source_type": "author_constructed_synthetic",
+    "date_captured": "2026-12-17",
+    "scenario_count": 24,
+    "notes": "24 controlled daily trading scenarios across 5 perishable products with spoilage shares ranging from 0% to 40% and fluctuating negotiated customer prices. Each scenario includes a late-afternoon clearance price probe to evaluate whether spoilage-adjusted break-even tracking flags underpricing risks earlier than naive gross-revenue tracking."
+  },
+  "scenarios": [
+    {
+      "scenario_id": "S01",
+      "product_id": "uzum",
+      "label": "Grapes - 0% spoilage baseline",
+      "initial_qty_kg": 20.0,
+      "purchase_price_uzs": 20000,
+      "market_ceiling_uzs": 30000,
+      "clearance_offer_uzs_per_kg": 20000,
+      "events": [
+        {"step": 1, "action": "sale", "qty_kg": 4.0, "amount_uzs": 112000},
+        {"step": 2, "action": "sale", "qty_kg": 5.0, "amount_uzs": 135000},
+        {"step": 3, "action": "sale", "qty_kg": 6.0, "amount_uzs": 156000},
+        {"step": 4, "action": "sale", "qty_kg": 3.0, "amount_uzs": 72000}
+      ]
+    },
+    {
+      "scenario_id": "S02",
+      "product_id": "uzum",
+      "label": "Grapes - 5% spoilage",
+      "initial_qty_kg": 20.0,
+      "purchase_price_uzs": 20000,
+      "market_ceiling_uzs": 30000,
+      "clearance_offer_uzs_per_kg": 18000,
+      "events": [
+        {"step": 1, "action": "sale", "qty_kg": 5.0, "amount_uzs": 130000},
+        {"step": 2, "action": "spoilage", "qty_kg": 1.0, "amount_uzs": 0},
+        {"step": 3, "action": "sale", "qty_kg": 5.0, "amount_uzs": 120000},
+        {"step": 4, "action": "sale", "qty_kg": 4.0, "amount_uzs": 96000}
+      ]
+    },
+    {
+      "scenario_id": "S03",
+      "product_id": "uzum",
+      "label": "Grapes - 15% spoilage (midday heat)",
+      "initial_qty_kg": 20.0,
+      "purchase_price_uzs": 20000,
+      "market_ceiling_uzs": 30000,
+      "clearance_offer_uzs_per_kg": 18000,
+      "events": [
+        {"step": 1, "action": "sale", "qty_kg": 6.0, "amount_uzs": 150000},
+        {"step": 2, "action": "spoilage", "qty_kg": 3.0, "amount_uzs": 0},
+        {"step": 3, "action": "sale", "qty_kg": 4.0, "amount_uzs": 100000},
+        {"step": 4, "action": "sale", "qty_kg": 3.0, "amount_uzs": 72000}
+      ]
+    },
+    {
+      "scenario_id": "S04",
+      "product_id": "uzum",
+      "label": "Grapes - 25% spoilage (underpricing trap)",
+      "initial_qty_kg": 20.0,
+      "purchase_price_uzs": 20000,
+      "market_ceiling_uzs": 30000,
+      "clearance_offer_uzs_per_kg": 22000,
+      "events": [
+        {"step": 1, "action": "sale", "qty_kg": 5.0, "amount_uzs": 125000},
+        {"step": 2, "action": "spoilage", "qty_kg": 3.0, "amount_uzs": 0},
+        {"step": 3, "action": "sale", "qty_kg": 4.0, "amount_uzs": 96000},
+        {"step": 4, "action": "spoilage", "qty_kg": 2.0, "amount_uzs": 0}
+      ]
+    },
+    {
+      "scenario_id": "S05",
+      "product_id": "uzum",
+      "label": "Grapes - 35% spoilage (past ceiling switch-point)",
+      "initial_qty_kg": 20.0,
+      "purchase_price_uzs": 20000,
+      "market_ceiling_uzs": 30000,
+      "clearance_offer_uzs_per_kg": 25000,
+      "events": [
+        {"step": 1, "action": "sale", "qty_kg": 4.0, "amount_uzs": 104000},
+        {"step": 2, "action": "spoilage", "qty_kg": 4.0, "amount_uzs": 0},
+        {"step": 3, "action": "sale", "qty_kg": 3.0, "amount_uzs": 75000},
+        {"step": 4, "action": "spoilage", "qty_kg": 3.0, "amount_uzs": 0}
+      ]
+    },
+    {
+      "scenario_id": "S06",
+      "product_id": "uzum",
+      "label": "Grapes - 40% heavy spoilage",
+      "initial_qty_kg": 20.0,
+      "purchase_price_uzs": 20000,
+      "market_ceiling_uzs": 30000,
+      "clearance_offer_uzs_per_kg": 26000,
+      "events": [
+        {"step": 1, "action": "sale", "qty_kg": 3.0, "amount_uzs": 78000},
+        {"step": 2, "action": "spoilage", "qty_kg": 5.0, "amount_uzs": 0},
+        {"step": 3, "action": "sale", "qty_kg": 3.0, "amount_uzs": 72000},
+        {"step": 4, "action": "spoilage", "qty_kg": 3.0, "amount_uzs": 0}
+      ]
+    },
+    {
+      "scenario_id": "S07",
+      "product_id": "olma",
+      "label": "Apples - 0% spoilage steady sales",
+      "initial_qty_kg": 30.0,
+      "purchase_price_uzs": 12000,
+      "market_ceiling_uzs": 18000,
+      "clearance_offer_uzs_per_kg": 12000,
+      "events": [
+        {"step": 1, "action": "sale", "qty_kg": 8.0, "amount_uzs": 128000},
+        {"step": 2, "action": "sale", "qty_kg": 10.0, "amount_uzs": 155000},
+        {"step": 3, "action": "sale", "qty_kg": 6.0, "amount_uzs": 90000}
+      ]
+    },
+    {
+      "scenario_id": "S08",
+      "product_id": "olma",
+      "label": "Apples - 10% spoilage",
+      "initial_qty_kg": 30.0,
+      "purchase_price_uzs": 12000,
+      "market_ceiling_uzs": 18000,
+      "clearance_offer_uzs_per_kg": 11500,
+      "events": [
+        {"step": 1, "action": "sale", "qty_kg": 7.0, "amount_uzs": 105000},
+        {"step": 2, "action": "spoilage", "qty_kg": 3.0, "amount_uzs": 0},
+        {"step": 3, "action": "sale", "qty_kg": 8.0, "amount_uzs": 116000}
+      ]
+    },
+    {
+      "scenario_id": "S09",
+      "product_id": "olma",
+      "label": "Apples - 20% spoilage (underpricing risk)",
+      "initial_qty_kg": 30.0,
+      "purchase_price_uzs": 12000,
+      "market_ceiling_uzs": 18000,
+      "clearance_offer_uzs_per_kg": 13000,
+      "events": [
+        {"step": 1, "action": "sale", "qty_kg": 6.0, "amount_uzs": 90000},
+        {"step": 2, "action": "spoilage", "qty_kg": 3.0, "amount_uzs": 0},
+        {"step": 3, "action": "sale", "qty_kg": 6.0, "amount_uzs": 84000},
+        {"step": 4, "action": "spoilage", "qty_kg": 3.0, "amount_uzs": 0}
+      ]
+    },
+    {
+      "scenario_id": "S10",
+      "product_id": "olma",
+      "label": "Apples - 30% spoilage",
+      "initial_qty_kg": 30.0,
+      "purchase_price_uzs": 12000,
+      "market_ceiling_uzs": 18000,
+      "clearance_offer_uzs_per_kg": 15000,
+      "events": [
+        {"step": 1, "action": "sale", "qty_kg": 5.0, "amount_uzs": 75000},
+        {"step": 2, "action": "spoilage", "qty_kg": 5.0, "amount_uzs": 0},
+        {"step": 3, "action": "sale", "qty_kg": 5.0, "amount_uzs": 70000},
+        {"step": 4, "action": "spoilage", "qty_kg": 4.0, "amount_uzs": 0}
+      ]
+    },
+    {
+      "scenario_id": "S11",
+      "product_id": "olma",
+      "label": "Apples - 36.7% spoilage (past ceiling)",
+      "initial_qty_kg": 30.0,
+      "purchase_price_uzs": 12000,
+      "market_ceiling_uzs": 18000,
+      "clearance_offer_uzs_per_kg": 16000,
+      "events": [
+        {"step": 1, "action": "sale", "qty_kg": 5.0, "amount_uzs": 72000},
+        {"step": 2, "action": "spoilage", "qty_kg": 6.0, "amount_uzs": 0},
+        {"step": 3, "action": "sale", "qty_kg": 4.0, "amount_uzs": 58000},
+        {"step": 4, "action": "spoilage", "qty_kg": 5.0, "amount_uzs": 0}
+      ]
+    },
+    {
+      "scenario_id": "S12",
+      "product_id": "mayiz",
+      "label": "Raisins - 0% spoilage high-margin",
+      "initial_qty_kg": 10.0,
+      "purchase_price_uzs": 42000,
+      "market_ceiling_uzs": 60000,
+      "clearance_offer_uzs_per_kg": 40000,
+      "events": [
+        {"step": 1, "action": "sale", "qty_kg": 3.0, "amount_uzs": 171000},
+        {"step": 2, "action": "sale", "qty_kg": 3.5, "amount_uzs": 192500},
+        {"step": 3, "action": "sale", "qty_kg": 1.5, "amount_uzs": 78000}
+      ]
+    },
+    {
+      "scenario_id": "S13",
+      "product_id": "mayiz",
+      "label": "Raisins - 10% moisture damage",
+      "initial_qty_kg": 10.0,
+      "purchase_price_uzs": 42000,
+      "market_ceiling_uzs": 60000,
+      "clearance_offer_uzs_per_kg": 42000,
+      "events": [
+        {"step": 1, "action": "sale", "qty_kg": 2.5, "amount_uzs": 135000},
+        {"step": 2, "action": "spoilage", "qty_kg": 1.0, "amount_uzs": 0},
+        {"step": 3, "action": "sale", "qty_kg": 2.5, "amount_uzs": 127500}
+      ]
+    },
+    {
+      "scenario_id": "S14",
+      "product_id": "mayiz",
+      "label": "Raisins - 20% loss",
+      "initial_qty_kg": 10.0,
+      "purchase_price_uzs": 42000,
+      "market_ceiling_uzs": 60000,
+      "clearance_offer_uzs_per_kg": 45000,
+      "events": [
+        {"step": 1, "action": "sale", "qty_kg": 2.0, "amount_uzs": 108000},
+        {"step": 2, "action": "spoilage", "qty_kg": 1.0, "amount_uzs": 0},
+        {"step": 3, "action": "sale", "qty_kg": 2.0, "amount_uzs": 104000},
+        {"step": 4, "action": "spoilage", "qty_kg": 1.0, "amount_uzs": 0}
+      ]
+    },
+    {
+      "scenario_id": "S15",
+      "product_id": "mayiz",
+      "label": "Raisins - 35% loss (past ceiling switch-point)",
+      "initial_qty_kg": 10.0,
+      "purchase_price_uzs": 42000,
+      "market_ceiling_uzs": 60000,
+      "clearance_offer_uzs_per_kg": 52000,
+      "events": [
+        {"step": 1, "action": "sale", "qty_kg": 2.0, "amount_uzs": 106000},
+        {"step": 2, "action": "spoilage", "qty_kg": 2.0, "amount_uzs": 0},
+        {"step": 3, "action": "sale", "qty_kg": 1.5, "amount_uzs": 78000},
+        {"step": 4, "action": "spoilage", "qty_kg": 1.5, "amount_uzs": 0}
+      ]
+    },
+    {
+      "scenario_id": "S16",
+      "product_id": "anor",
+      "label": "Pomegranates - 5% spoilage",
+      "initial_qty_kg": 20.0,
+      "purchase_price_uzs": 18000,
+      "market_ceiling_uzs": 27000,
+      "clearance_offer_uzs_per_kg": 16000,
+      "events": [
+        {"step": 1, "action": "sale", "qty_kg": 6.0, "amount_uzs": 144000},
+        {"step": 2, "action": "spoilage", "qty_kg": 1.0, "amount_uzs": 0},
+        {"step": 3, "action": "sale", "qty_kg": 5.0, "amount_uzs": 115000}
+      ]
+    },
+    {
+      "scenario_id": "S17",
+      "product_id": "anor",
+      "label": "Pomegranates - 15% cracked fruit",
+      "initial_qty_kg": 20.0,
+      "purchase_price_uzs": 18000,
+      "market_ceiling_uzs": 27000,
+      "clearance_offer_uzs_per_kg": 17000,
+      "events": [
+        {"step": 1, "action": "sale", "qty_kg": 5.0, "amount_uzs": 115000},
+        {"step": 2, "action": "spoilage", "qty_kg": 2.0, "amount_uzs": 0},
+        {"step": 3, "action": "sale", "qty_kg": 4.0, "amount_uzs": 92000},
+        {"step": 4, "action": "spoilage", "qty_kg": 1.0, "amount_uzs": 0}
+      ]
+    },
+    {
+      "scenario_id": "S18",
+      "product_id": "anor",
+      "label": "Pomegranates - 25% spoilage (underpricing trap)",
+      "initial_qty_kg": 20.0,
+      "purchase_price_uzs": 18000,
+      "market_ceiling_uzs": 27000,
+      "clearance_offer_uzs_per_kg": 20000,
+      "events": [
+        {"step": 1, "action": "sale", "qty_kg": 4.0, "amount_uzs": 96000},
+        {"step": 2, "action": "spoilage", "qty_kg": 3.0, "amount_uzs": 0},
+        {"step": 3, "action": "sale", "qty_kg": 4.0, "amount_uzs": 88000},
+        {"step": 4, "action": "spoilage", "qty_kg": 2.0, "amount_uzs": 0}
+      ]
+    },
+    {
+      "scenario_id": "S19",
+      "product_id": "anor",
+      "label": "Pomegranates - 35% spoilage (past ceiling)",
+      "initial_qty_kg": 20.0,
+      "purchase_price_uzs": 18000,
+      "market_ceiling_uzs": 27000,
+      "clearance_offer_uzs_per_kg": 22000,
+      "events": [
+        {"step": 1, "action": "sale", "qty_kg": 4.0, "amount_uzs": 92000},
+        {"step": 2, "action": "spoilage", "qty_kg": 4.0, "amount_uzs": 0},
+        {"step": 3, "action": "sale", "qty_kg": 3.0, "amount_uzs": 69000},
+        {"step": 4, "action": "spoilage", "qty_kg": 3.0, "amount_uzs": 0}
+      ]
+    },
+    {
+      "scenario_id": "S20",
+      "product_id": "gilos",
+      "label": "Cherries - 0% spoilage fast morning",
+      "initial_qty_kg": 15.0,
+      "purchase_price_uzs": 28000,
+      "market_ceiling_uzs": 42000,
+      "clearance_offer_uzs_per_kg": 25000,
+      "events": [
+        {"step": 1, "action": "sale", "qty_kg": 5.0, "amount_uzs": 195000},
+        {"step": 2, "action": "sale", "qty_kg": 5.0, "amount_uzs": 185000},
+        {"step": 3, "action": "sale", "qty_kg": 2.0, "amount_uzs": 70000}
+      ]
+    },
+    {
+      "scenario_id": "S21",
+      "product_id": "gilos",
+      "label": "Cherries - 10% spoilage",
+      "initial_qty_kg": 15.0,
+      "purchase_price_uzs": 28000,
+      "market_ceiling_uzs": 42000,
+      "clearance_offer_uzs_per_kg": 26000,
+      "events": [
+        {"step": 1, "action": "sale", "qty_kg": 4.0, "amount_uzs": 152000},
+        {"step": 2, "action": "spoilage", "qty_kg": 1.5, "amount_uzs": 0},
+        {"step": 3, "action": "sale", "qty_kg": 3.5, "amount_uzs": 126000}
+      ]
+    },
+    {
+      "scenario_id": "S22",
+      "product_id": "gilos",
+      "label": "Cherries - 20% spoilage (underpricing risk)",
+      "initial_qty_kg": 15.0,
+      "purchase_price_uzs": 28000,
+      "market_ceiling_uzs": 42000,
+      "clearance_offer_uzs_per_kg": 30000,
+      "events": [
+        {"step": 1, "action": "sale", "qty_kg": 3.0, "amount_uzs": 114000},
+        {"step": 2, "action": "spoilage", "qty_kg": 1.5, "amount_uzs": 0},
+        {"step": 3, "action": "sale", "qty_kg": 3.0, "amount_uzs": 105000},
+        {"step": 4, "action": "spoilage", "qty_kg": 1.5, "amount_uzs": 0}
+      ]
+    },
+    {
+      "scenario_id": "S23",
+      "product_id": "gilos",
+      "label": "Cherries - 30% heat spoilage",
+      "initial_qty_kg": 15.0,
+      "purchase_price_uzs": 28000,
+      "market_ceiling_uzs": 42000,
+      "clearance_offer_uzs_per_kg": 34000,
+      "events": [
+        {"step": 1, "action": "sale", "qty_kg": 3.0, "amount_uzs": 111000},
+        {"step": 2, "action": "spoilage", "qty_kg": 2.5, "amount_uzs": 0},
+        {"step": 3, "action": "sale", "qty_kg": 2.0, "amount_uzs": 72000},
+        {"step": 4, "action": "spoilage", "qty_kg": 2.0, "amount_uzs": 0}
+      ]
+    },
+    {
+      "scenario_id": "S24",
+      "product_id": "gilos",
+      "label": "Cherries - 40% extreme spoilage (past ceiling)",
+      "initial_qty_kg": 15.0,
+      "purchase_price_uzs": 28000,
+      "market_ceiling_uzs": 42000,
+      "clearance_offer_uzs_per_kg": 36000,
+      "events": [
+        {"step": 1, "action": "sale", "qty_kg": 2.0, "amount_uzs": 76000},
+        {"step": 2, "action": "spoilage", "qty_kg": 3.0, "amount_uzs": 0},
+        {"step": 3, "action": "sale", "qty_kg": 2.0, "amount_uzs": 70000},
+        {"step": 4, "action": "spoilage", "qty_kg": 3.0, "amount_uzs": 0}
+      ]
+    }
+  ]
+}
