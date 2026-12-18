@@ -2,7 +2,15 @@
 
 A lightweight, mobile-first web application (PWA) with Uzbek voice input and rule-based text parsing for daily inventory, negotiated-price sales, spoilage, and real-time break-even tracking in small perishable-goods retail.
 
-**Live Mobile Web App (GitHub Pages):** `https://sanjarbekismoilov.github.io/bozor-hisob/` *(enable GitHub Pages from `main` -> `/docs` in repository settings)*
+**Live Mobile Web App (GitHub Pages):** `https://sanjarbekismoilov.github.io/bozor-hisob/` *(published from branch `main` -> `/docs`; browser self-tests at `https://sanjarbekismoilov.github.io/bozor-hisob/tests.html`)*
+
+## How the Spoilage-Adjusted Break-Even Works (Quick Example)
+
+Suppose a vendor buys **20 kg of grapes** in the morning at **20,000 UZS/kg** (`400,000 UZS` invested). By midday, **10 kg** are sold for **250,000 UZS** (`150,000 UZS` still left to recover) and **3 kg spoil**:
+
+- **Ignoring spoilage (naive):** `150,000 / 10 kg = 15,000 UZS/kg` (falsely makes an `18,000 UZS/kg` clearance offer look safe).
+- **Bozor Hisob (spoilage-adjusted):** `150,000 / 7 kg = 21,429 UZS/kg` (immediately flags that selling below `21,429 UZS/kg` locks in a daily loss).
+- **Exact spoilage switch-point (`s*`):** At a `30,000 UZS/kg` market ceiling, `s* = (1 - 20,000 / 30,000) * 100% = 33.33%`. Once spoilage exceeds `33.33%`, breaking even becomes impossible even at maximum market price.
 
 ## Project Overview
 
