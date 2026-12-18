@@ -1,0 +1,5 @@
+subset,n,domain_exact_count,domain_exact_pct,domain_ci95_low,domain_ci95_high,baseline_exact_count,baseline_exact_pct,baseline_ci95_low,baseline_ci95_high,gain_pp,domain_intent_pct,baseline_intent_pct,domain_product_pct,baseline_product_pct,domain_qty_pct,baseline_qty_pct,domain_amount_pct,baseline_amount_pct,paired_both_correct,paired_domain_only,paired_baseline_only,paired_both_wrong,mcnemar_chi2_cc,mcnemar_p_value,significant_alpha_0_05
+clean_latin,50,50,100.0,92.87,100.0,45,90.0,78.64,95.65,10.0,100.0,90.0,100.0,89.13,100.0,89.13,100.0,97.06,45,5,0,0,3.2,0.0625,False
+cyrillic_and_colloquial,50,48,96.0,86.54,98.9,4,8.0,3.15,18.84,88.0,100.0,12.0,97.83,17.39,100.0,0.0,97.06,0.0,4,44,0,2,42.0227,1.1368683772161603e-13,True
+simulated_asr_noise,50,42,84.0,71.49,91.66,4,8.0,3.15,18.84,76.0,98.0,32.0,91.3,4.35,93.48,19.57,91.18,38.24,4,38,0,8,36.0263,7.275957614183426e-12,True
+overall,150,140,93.33,88.16,96.34,53,35.33,28.14,43.26,58.0,99.33,44.67,96.38,36.96,97.83,36.23,96.08,45.1,53,87,0,10,85.0115,1.2924697071141057e-26,True

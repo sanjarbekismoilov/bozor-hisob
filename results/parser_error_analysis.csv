@@ -1,0 +1,11 @@
+utterance_id,tier,text,expected_action,predicted_action,expected_product,predicted_product,expected_qty_kg,predicted_qty_kg,expected_amount_uzs,predicted_amount_uzs,missing_fields,notes
+U078,cyrillic_and_colloquial,uch yarim kilo meva ellik mingga berdim,sale,sale,olma,,3.5,3.5,50000,50000,product,ambiguous generic word meva instead of specific product (hard edge case)
+U079,cyrillic_and_colloquial,to'rt kilo anor to'qson berdim,sale,sale,anor,anor,4.0,4.0,90000,0,amount_uzs,omitted currency word ming in hurried speech (hard edge case)
+U123,simulated_asr_noise,2 kilo gel 74 mingga sotdim,sale,sale,gilos,,2.0,2.0,74000,74000,product,severely truncated ASR product word gel (hard ASR failure)
+U124,simulated_asr_noise,bir kilo uzim yigirma sakkiz berdim,sale,sale,uzum,uzum,1.0,1.0,28000,0,amount_uzs,dropped currency keyword ming in noisy ASR (hard ASR failure)
+U125,simulated_asr_noise,500 olmaa 8 mingga sotdim,sale,sale,olma,olma,0.5,,8000,8000,qty_kg,dropped weight unit gramm in noisy ASR (hard ASR failure)
+U126,simulated_asr_noise,250 gram mayis 14 mingga qoldi,sale,invalid,mayiz,,0.25,,14000,0,,misheard action verb qoldi instead of sotdim (hard ASR failure)
+U127,simulated_asr_noise,1 5 anar 36 mingga sotdim,sale,sale,anor,anor,1.5,,36000,36000,qty_kg,dropped weight unit kilo in noisy ASR (hard ASR failure)
+U128,simulated_asr_noise,600 gram meva 23 mingga berdim,sale,sale,gilos,,0.6,0.6,23000,23000,product,ASR substituted generic meva for gilos (hard ASR failure)
+U129,simulated_asr_noise,3 5 kilo uzb 91 mingga sotdim,sale,sale,uzum,,3.5,3.5,91000,91000,product,heavily corrupted ASR token uzb for uzum (hard ASR failure)
+U130,simulated_asr_noise,aka 2 kilo alma 28 sotdim,sale,sale,olma,olma,2.0,2.0,28000,0,amount_uzs,dropped currency unit ming/som in noisy ASR (hard ASR failure)

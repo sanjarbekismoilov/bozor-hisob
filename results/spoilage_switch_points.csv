@@ -1,0 +1,6 @@
+product_id,name_en,purchase_price_uzs,market_ceiling_uzs,switch_point_pct,be_price_at_0pct_uzs,be_price_at_10pct_uzs,be_price_at_20pct_uzs,be_price_at_30pct_uzs,be_price_at_35pct_uzs,be_price_at_40pct_uzs
+uzum,Grapes,20000,30000,33.33,20000.0,22222.22,25000.0,28571.43,30769.23,33333.33
+mayiz,Raisins,42000,60000,30.0,42000.0,46666.67,52500.0,60000.0,64615.38,70000.0
+olma,Apples,12000,18000,33.33,12000.0,13333.33,15000.0,17142.86,18461.54,20000.0
+anor,Pomegranates,18000,27000,33.33,18000.0,20000.0,22500.0,25714.29,27692.31,30000.0
+gilos,Cherries,28000,42000,33.33,28000.0,31111.11,35000.0,40000.0,43076.92,46666.67

@@ -1,0 +1,25 @@
+scenario_id,product_id,label,theoretical_switch_point_pct,final_spoilage_pct,final_remaining_kg,final_deficit_uzs,final_net_profit_uzs,final_min_breakeven_uzs,final_naive_breakeven_uzs,final_price_gap_uzs,clearance_offer_uzs,final_status,underpricing_flagged_adjusted,underpricing_flagged_naive,first_risk_step_adjusted,first_risk_step_naive,early_warning_lead_steps,ceiling_breached_adjusted,ceiling_breached_naive
+S01,uzum,Grapes - 0% spoilage baseline,33.33,0.0,2.0,0.0,75000.0,0.0,0.0,0.0,20000.0,profitable,False,False,,,,False,False
+S02,uzum,Grapes - 5% spoilage,33.33,5.0,5.0,54000.0,-54000.0,10800.0,9000.0,1800.0,18000.0,safe,False,False,2,,3,False,False
+S03,uzum,Grapes - 15% spoilage (midday heat),33.33,15.0,4.0,78000.0,-78000.0,19500.0,11142.86,8357.14,18000.0,safe,True,False,2,,3,False,False
+S04,uzum,Grapes - 25% spoilage (underpricing trap),33.33,25.0,6.0,179000.0,-179000.0,29833.33,16272.73,13560.6,22000.0,safe,True,False,2,,3,False,False
+S05,uzum,Grapes - 35% spoilage (past ceiling switch-point),33.33,35.0,6.0,221000.0,-221000.0,36833.33,17000.0,19833.33,25000.0,warning_above_ceiling,True,False,4,,1,True,False
+S06,uzum,Grapes - 40% heavy spoilage,33.33,40.0,6.0,250000.0,-250000.0,41666.67,17857.14,23809.53,26000.0,warning_above_ceiling,True,False,2,,3,True,False
+S07,olma,Apples - 0% spoilage steady sales,33.33,0.0,6.0,0.0,13000.0,0.0,0.0,0.0,12000.0,profitable,False,False,,,,False,False
+S08,olma,Apples - 10% spoilage,33.33,10.0,12.0,139000.0,-139000.0,11583.33,9266.67,2316.66,11500.0,safe,True,False,2,,2,False,False
+S09,olma,Apples - 20% spoilage (underpricing risk),33.33,20.0,12.0,186000.0,-186000.0,15500.0,10333.33,5166.67,13000.0,safe,True,False,4,,1,False,False
+S10,olma,Apples - 30% spoilage,33.33,30.0,11.0,215000.0,-215000.0,19545.45,10750.0,8795.45,15000.0,warning_above_ceiling,True,False,4,,1,True,False
+S11,olma,Apples - 36.7% spoilage (past ceiling),33.33,36.67,10.0,230000.0,-230000.0,23000.0,10952.38,12047.62,16000.0,warning_above_ceiling,True,False,4,,1,True,False
+S12,mayiz,Raisins - 0% spoilage high-margin,30.0,0.0,2.0,0.0,21500.0,0.0,0.0,0.0,40000.0,profitable,False,False,,,,False,False
+S13,mayiz,Raisins - 10% moisture damage,30.0,10.0,4.0,157500.0,-157500.0,39375.0,31500.0,7875.0,42000.0,safe,False,False,2,,2,False,False
+S14,mayiz,Raisins - 20% loss,30.0,20.0,4.0,208000.0,-208000.0,52000.0,34666.67,17333.33,45000.0,safe,True,False,4,,1,False,False
+S15,mayiz,Raisins - 35% loss (past ceiling switch-point),30.0,35.0,3.0,236000.0,-236000.0,78666.67,36307.69,42358.98,52000.0,warning_above_ceiling,True,False,2,,3,True,False
+S16,anor,Pomegranates - 5% spoilage,33.33,5.0,8.0,101000.0,-101000.0,12625.0,11222.22,1402.78,16000.0,safe,False,False,2,,2,False,False
+S17,anor,Pomegranates - 15% cracked fruit,33.33,15.0,8.0,153000.0,-153000.0,19125.0,13909.09,5215.91,17000.0,safe,True,False,2,,3,False,False
+S18,anor,Pomegranates - 25% spoilage (underpricing trap),33.33,25.0,7.0,176000.0,-176000.0,25142.86,14666.67,10476.19,20000.0,safe,True,False,2,,3,False,False
+S19,anor,Pomegranates - 35% spoilage (past ceiling),33.33,35.0,6.0,199000.0,-199000.0,33166.67,15307.69,17858.98,22000.0,warning_above_ceiling,True,False,2,,3,True,False
+S20,gilos,Cherries - 0% spoilage fast morning,33.33,0.0,3.0,0.0,30000.0,0.0,0.0,0.0,25000.0,profitable,False,False,,,,False,False
+S21,gilos,Cherries - 10% spoilage,33.33,10.0,6.0,142000.0,-142000.0,23666.67,18933.33,4733.34,26000.0,safe,False,False,2,,2,False,False
+S22,gilos,Cherries - 20% spoilage (underpricing risk),33.33,20.0,6.0,201000.0,-201000.0,33500.0,22333.33,11166.67,30000.0,safe,True,False,4,,1,False,False
+S23,gilos,Cherries - 30% heat spoilage,33.33,30.0,5.5,237000.0,-237000.0,43090.91,23700.0,19390.91,34000.0,warning_above_ceiling,True,False,4,,1,True,False
+S24,gilos,Cherries - 40% extreme spoilage (past ceiling),33.33,40.0,5.0,274000.0,-274000.0,54800.0,24909.09,29890.91,36000.0,warning_above_ceiling,True,False,4,,1,True,False
