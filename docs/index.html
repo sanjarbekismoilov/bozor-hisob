@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#23395b">
+  <title>Bozor Hisob — Uzbek Voice Inventory &amp; Break-Even Tracker</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-bar">
+      <div class="brand">
+        <h1>Bozor Hisob</h1>
+        <p data-i18n="subtitle">Kunlik qoldiq va bezzaud (nolga chiqish) hisobi</p>
+      </div>
+      <div class="top-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button type="button" id="btnLangUz" class="active">UZ</button>
+          <button type="button" id="btnLangEn">EN</button>
+        </div>
+        <button type="button" id="btnOpenSetup" class="icon-btn" data-i18n="setupBtn">Partiya</button>
+      </div>
+    </header>
+
+    <section class="summary-grid" aria-label="Daily totals">
+      <div class="metric-card">
+        <div class="metric-label" data-i18n="invested">Xarajat (so'm)</div>
+        <div class="metric-value" id="sumCost">0</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label" data-i18n="revenue">Tushum (so'm)</div>
+        <div class="metric-value" id="sumRev">0</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label" data-i18n="netProfit">Foyda / Kamomad</div>
+        <div class="metric-value" id="sumNet">0</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label" data-i18n="spoilageLoss">Chirish zarari</div>
+        <div class="metric-value warn" id="sumSpoil">0</div>
+      </div>
+    </section>
+
+    <section class="panel" aria-label="Voice input and confirmation">
+      <div class="panel-header">
+        <h2 data-i18n="voiceTitle">Ovozli kiritish (O'zbekcha)</h2>
+      </div>
+      <div class="small-note" data-i18n="voiceHint">Masalan: «1.5 kilo uzum 45 mingga sotdim» yoki «2 kilo uzum chiridi»</div>
+      <div class="voice-input-row" style="margin-top:8px;">
+        <input type="text" id="phraseInput" autocomplete="off" placeholder="Ovoz bilan ayting yoki iborani yozing...">
+        <button type="button" id="btnParse" class="btn btn-primary" data-i18n="parseBtn">Tahlil qilish</button>
+      </div>
+      <div id="voiceStatus" class="voice-status"></div>
+      <div id="sampleChips" class="sample-chips"></div>
+
+      <div id="confirmCard" class="confirm-card hidden">
+        <div class="confirm-top">
+          <strong data-i18n="confirmTitle">Tasdiqlash (1 bosishda saqlash)</strong>
+          <span id="confirmBadge" class="badge badge-sale">Sotuv</span>
+        </div>
+        <div class="small-note" style="margin-bottom:8px;">
+          <span data-i18n="rawLabel">Eshitilgan matn:</span>
+          <em id="confirmRawText"></em>
+        </div>
+        <div class="confirm-grid">
+          <div class="confirm-field">
+            <label for="confirmAction" data-i18n="actionLabel">Amal</label>
+            <select id="confirmAction">
+              <option value="sale" data-i18n="actionSale">Sotuv</option>
+              <option value="spoilage" data-i18n="actionSpoilage">Chirish / isrof</option>
+              <option value="restock" data-i18n="actionRestock">Kirim / partiya</option>
+            </select>
+          </div>
+          <div class="confirm-field">
+            <label for="confirmProduct" data-i18n="productLabel">Mahsulot</label>
+            <select id="confirmProduct"></select>
+          </div>
+          <div class="confirm-field">
+            <label for="confirmQty" data-i18n="qtyLabel">Vazn (kg)</label>
+            <input type="number" id="confirmQty" step="0.05" min="0.05">
+          </div>
+          <div class="confirm-field" id="confirmAmountWrap">
+            <label for="confirmAmount" data-i18n="amountLabel">Summa (so'm)</label>
+            <input type="number" id="confirmAmount" step="500" min="0">
+          </div>
+        </div>
+        <div class="confirm-actions">
+          <button type="button" id="btnConfirmSave" class="btn btn-success" data-i18n="confirmBtn">Tasdiqlash va saqlash</button>
+          <button type="button" id="btnConfirmCancel" class="btn btn-outline" data-i18n="cancelBtn">Bekor qilish</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" aria-label="Active produce batches">
+      <div class="panel-header">
+        <h2 data-i18n="productsTitle">Mahsulotlar va nolga chiqish narxi</h2>
+      </div>
+      <div id="productsGrid" class="products-grid"></div>
+    </section>
+
+    <section class="panel" aria-label="Tools and daily history">
+      <div class="tab-row">
+        <button type="button" id="tab_ledger" class="tab-btn active" data-i18n="tabLedger">Tarix va eksport</button>
+        <button type="button" id="tab_manual" class="tab-btn" data-i18n="tabManual">Qo'lda kiritish</button>
+        <button type="button" id="tab_setup" class="tab-btn" data-i18n="tabSetup">Ertalabki partiya (3–5 tovar)</button>
+      </div>
+
+      <div id="panel_ledger">
+        <div class="toolbar" style="margin-bottom:10px;">
+          <button type="button" id="btnExportCsv" class="btn btn-primary" data-i18n="exportCsv">CSV yuklash</button>
+          <button type="button" id="btnExportJson" class="btn btn-outline" data-i18n="exportJson">JSON yuklash</button>
+          <button type="button" id="btnUndo" class="btn btn-outline" data-i18n="undoBtn">Oxirgisini bekor qilish</button>
+          <button type="button" id="btnResetDay" class="btn btn-danger-outline" data-i18n="resetDayBtn">Kunni yangidan boshlash</button>
+        </div>
+        <div class="ledger-wrap">
+          <table class="ledger">
+            <thead>
+              <tr>
+                <th data-i18n="colTime">Vaqt</th>
+                <th data-i18n="colAction">Amal</th>
+                <th data-i18n="colProd">Mahsulot</th>
+                <th data-i18n="colQty">Kg</th>
+                <th data-i18n="colAmount">So'm</th>
+                <th data-i18n="colSource">Manba / ibora</th>
+              </tr>
+            </thead>
+            <tbody id="ledgerBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="panel_manual" class="hidden">
+        <form id="manualForm">
+          <div class="form-grid">
+            <div>
+              <label for="manualAction" data-i18n="actionLabel">Amal</label>
+              <select id="manualAction">
+                <option value="sale" data-i18n="actionSale">Sotuv</option>
+                <option value="spoilage" data-i18n="actionSpoilage">Chirish / isrof</option>
+                <option value="restock" data-i18n="actionRestock">Kirim / partiya</option>
+              </select>
+            </div>
+            <div>
+              <label for="manualProduct" data-i18n="productLabel">Mahsulot</label>
+              <select id="manualProduct"></select>
+            </div>
+            <div>
+              <label for="manualQty" data-i18n="qtyLabel">Vazn (kg)</label>
+              <input type="number" id="manualQty" step="0.05" min="0.05" required>
+            </div>
+            <div id="manualAmountWrap">
+              <label for="manualAmount" data-i18n="amountLabel">Summa (so'm)</label>
+              <input type="number" id="manualAmount" step="500" min="0">
+            </div>
+          </div>
+          <button type="submit" class="btn btn-accent" data-i18n="manualSave">Qo'lda saqlash</button>
+        </form>
+      </div>
+
+      <div id="panel_setup" class="hidden">
+        <p class="small-note" data-i18n="setupNote">Bugun sotiladigan 3–5 mahsulotni tanlang, vazn va xarid narxini kiriting.</p>
+        <div id="setupRows"></div>
+        <div style="margin-top:10px;">
+          <button type="button" id="btnApplySetup" class="btn btn-primary" data-i18n="applySetup">Partiyani yangilash</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="bottom-mic-bar">
+    <button type="button" id="micFab" class="mic-fab">
+      <span aria-hidden="true">&#127908;</span>
+      <span id="micFabLabel" data-i18n="micStart">Gapirish (O'zbekcha uz-UZ)</span>
+    </button>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="./parser.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

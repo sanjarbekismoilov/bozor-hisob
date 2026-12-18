@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bozor Hisob — Client Self-Tests</title>
+  <style>
+    body { font-family: system-ui, Arial, sans-serif; max-width: 720px; margin: 24px auto; padding: 0 16px; background: #fbf7f2; color: #1d2633; }
+    h1 { color: #23395b; font-size: 1.3rem; }
+    .summary { padding: 12px 14px; border-radius: 10px; font-weight: 700; margin-bottom: 14px; }
+    .summary.pass { background: #e6f4ec; color: #2f6f4e; }
+    .summary.fail { background: #fdecea; color: #b42318; }
+    ul { list-style: none; padding: 0; }
+    li { padding: 8px 10px; border-bottom: 1px solid #e4d8ca; font-size: 0.9rem; }
+    li.ok::before { content: "[PASS] "; color: #2f6f4e; font-weight: 700; }
+    li.err::before { content: "[FAIL] "; color: #b42318; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <h1>Bozor Hisob — Browser Unit Self-Tests</h1>
+  <div id="summary" class="summary">Running...</div>
+  <ul id="results"></ul>
+
+  <script src="./parser.js"></script>
+  <script>
+    (function () {
+      const Core = window.BozorHisobCore;
+      const tests = [
+        ["Clean Latin sale", () => {
+          const r = Core.parseUzbekUtterance("1.5 kilo uzum 45 mingga sotdim");
+          return r.action === "sale" && r.product === "uzum" && r.qty_kg === 1.5 && r.amount_uzs === 45000;
+        }],
+        ["Cyrillic spoken sale", () => {
+          const r = Core.parseUzbekUtterance("2 кило узум 55 мингга сотдим");
+          return r.action === "sale" && r.product === "uzum" && r.qty_kg === 2 && r.amount_uzs === 55000;
+        }],
+        ["Spoken Uzbek numerals", () => {
+          const r = Core.parseUzbekUtterance("bir yarim kilo uzum qirq besh mingga sotdim");
+          return r.action === "sale" && r.product === "uzum" && r.qty_kg === 1.5 && r.amount_uzs === 45000;
+        }],
+        ["Spoilage with grams", () => {
+          const r = Core.parseUzbekUtterance("500 gramm gilos chiridi");
+          return r.action === "spoilage" && r.product === "gilos" && r.qty_kg === 0.5 && r.amount_uzs === 0;
+        }],
+        ["ASR split decimal and fuzzy typo", () => {
+          const r = Core.parseUzbekUtterance("1 5 kilo uzim 45 mingga sotdim");
+          return r.action === "sale" && r.product === "uzum" && r.qty_kg === 1.5 && r.amount_uzs === 45000;
+        }],
+        ["Self-correction with emas", () => {
+          const r = Core.parseUzbekUtterance("on besh yuz emas 1 5 kg olma 22 ming berdim");
+          return r.action === "sale" && r.product === "olma" && r.qty_kg === 1.5 && r.amount_uzs === 22000;
+        }],
+        ["Reject non-transaction question", () => {
+          const r = Core.parseUzbekUtterance("uzum qancha turadi");
+          return r.action === "invalid";
+        }],
+        ["Spoilage-adjusted break-even calculation", () => {
+          const m = Core.computeBatchMetrics({
+            initial_qty_kg: 20, purchase_price_uzs: 20000, market_ceiling_uzs: 30000,
+            sold_qty_kg: 10, revenue_uzs: 250000, spoiled_qty_kg: 3
+          });
+          return m.remaining_qty_kg === 7 && m.min_breakeven_price_uzs === 21428.57 && m.naive_breakeven_price_uzs === 15000;
+        }],
+        ["Profitable status sets break-even to zero", () => {
+          const m = Core.computeBatchMetrics({
+            initial_qty_kg: 10, purchase_price_uzs: 20000, market_ceiling_uzs: 30000,
+            sold_qty_kg: 8, revenue_uzs: 224000, spoiled_qty_kg: 0
+          });
+          return m.status === "profitable" && m.min_breakeven_price_uzs === 0 && m.net_profit_uzs === 24000;
+        }]
+      ];
+
+      const ul = document.getElementById("results");
+      let passed = 0;
+      tests.forEach(([name, fn]) => {
+        let ok = false;
+        try { ok = Boolean(fn()); } catch (_e) { ok = false; }
+        if (ok) passed += 1;
+        const li = document.createElement("li");
+        li.className = ok ? "ok" : "err";
+        li.textContent = name;
+        ul.appendChild(li);
+      });
+
+      const summary = document.getElementById("summary");
+      summary.textContent = `Passed ${passed} / ${tests.length} client self-tests`;
+      summary.className = `summary ${passed === tests.length ? "pass" : "fail"}`;
+      window.__BOZOR_TESTS_RESULT__ = { passed, total: tests.length };
+    })();
+  </script>
+</body>
+</html>

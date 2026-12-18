@@ -1,0 +1,10 @@
+{
+  "name": "Bozor Hisob",
+  "short_name": "Bozor Hisob",
+  "description": "Mobile daily inventory, Uzbek voice input, and spoilage-adjusted break-even tracker for small perishable-goods stalls.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fbf7f2",
+  "theme_color": "#23395b",
+  "lang": "uz"
+}
