@@ -56,10 +56,12 @@ class BatchState:
 
     @property
     def remaining_qty_kg(self) -> float:
+        """Usable stock left on the stall after both sales and spoiled produce."""
         return round(max(0.0, self.total_stocked_kg - self.sold_qty_kg - self.spoiled_qty_kg), 4)
 
     @property
     def naive_remaining_qty_kg(self) -> float:
+        """Stock left if spoilage is ignored (used as baseline comparison in H2)."""
         return round(max(0.0, self.total_stocked_kg - self.sold_qty_kg), 4)
 
     @property
@@ -91,6 +93,11 @@ class BatchState:
         return round(self.deficit_uzs / self.naive_remaining_qty_kg, 2)
 
     def apply_event(self, action: str, qty_kg: float, amount_uzs: float = 0.0) -> None:
+        """Apply one confirmed sale, spoilage write-off, or mid-day restock event.
+
+        Raises ValueError if a sale or spoilage quantity exceeds usable remaining stock,
+        preventing negative inventory balances in the daily ledger.
+        """
         if qty_kg <= 0:
             raise ValueError("qty_kg must be positive")
         if action == "sale":

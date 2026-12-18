@@ -150,6 +150,11 @@
     return out;
   }
 
+  /**
+   * Normalize raw Uzbek text from Web Speech API or keyboard input:
+   * transliterate Cyrillic, unify apostrophes/commas, keep text after 'emas',
+   * and repair split numbers ('1 5 kilo' -> '1.5 kilo', '19 000' -> '19000').
+   */
   function normalizeText(text) {
     let norm = transliterateCyrillic(text);
     norm = norm.replace(/[‘’`ʼ]/g, "'");
@@ -385,6 +390,10 @@
     };
   }
 
+  /**
+   * Compute spoilage-adjusted remaining stock, profit/deficit, dynamic minimum
+   * break-even price per remaining kg, naive comparison price, and switch-point s*.
+   */
   function computeBatchMetrics(batch) {
     const totalStockedKg = round4((batch.initial_qty_kg || 0) + (batch.restocked_qty_kg || 0));
     const totalCostUzs = round2(

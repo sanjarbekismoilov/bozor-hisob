@@ -108,6 +108,14 @@ def transliterate_cyrillic(text: str) -> str:
 
 
 def normalize_text(text: str) -> str:
+    """Clean raw Uzbek voice text before slot extraction.
+
+    Steps:
+    1. Transliterate Cyrillic Uzbek letters to standard Latin script.
+    2. Normalize apostrophes and decimal commas (e.g. '2,5' -> '2.5').
+    3. If the speaker self-corrected using 'emas', keep only the corrected phrase after 'emas'.
+    4. Rejoin space-separated thousands ('19 000' -> '19000') and split decimals ('1 5 kilo' -> '1.5 kilo').
+    """
     norm = transliterate_cyrillic(text)
     norm = norm.replace("‘", "'").replace("’", "'").replace("`", "'").replace("ʼ", "'")
     # Convert decimal comma between digits (e.g. 2,5 -> 2.5)
@@ -293,6 +301,15 @@ def extract_amount_uzs(norm_text: str) -> Optional[int]:
 
 
 def parse_uzbek_utterance(text: str, catalog: Optional[List[dict]] = None) -> ParseResult:
+    """Parse one spoken Uzbek market phrase into a structured transaction record.
+
+    Pipeline:
+    1. Normalize script, punctuation, self-corrections, and split numbers.
+    2. Convert spoken Uzbek numerals ('bir yarim', 'qirq besh') to numeric tokens.
+    3. Detect action intent (spoilage -> restock -> sale) while rejecting questions/chatter.
+    4. Match produce item (exact alias first, then Levenshtein fuzzy match) and extract kg + UZS.
+    5. Flag missing fields so the UI confirmation card prompts the vendor before saving.
+    """
     if catalog is None:
         catalog = load_catalog()
 

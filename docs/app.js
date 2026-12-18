@@ -70,7 +70,9 @@
       toastStockErr: "Xatolik: kiritilgan vazn qoldiqdan katta.",
       toastMissingErr: "Iltimos, barcha kerakli maydonlarni to'ldiring.",
       toastUndone: "Oxirgi yozuv bekor qilindi.",
-      toastSetupSaved: "Ertalabki partiya yangilandi."
+      toastSetupSaved: "Ertalabki partiya yangilandi.",
+      switchLabel: "maks. chirish chegarasi",
+      footerTests: "Brauzer testlarini ochish (tests.html)"
     },
     en: {
       subtitle: "Daily Perishable Stock & Live Break-Even Tracker",
@@ -137,7 +139,9 @@
       toastStockErr: "Error: quantity exceeds remaining stock.",
       toastMissingErr: "Please fill all required fields.",
       toastUndone: "Last entry undone.",
-      toastSetupSaved: "Morning batch setup updated."
+      toastSetupSaved: "Morning batch setup updated.",
+      switchLabel: "max spoilage limit",
+      footerTests: "Open browser self-tests (tests.html)"
     }
   };
 
@@ -413,7 +417,7 @@
         <div class="prod-head">
           <div>
             <div class="prod-name">${productLabel(item.id)}</div>
-            <div class="prod-sub">${fmtKg(m.total_stocked_kg)} kg × ${fmtNum(b.purchase_price_uzs)} UZS · s* = ${m.switch_point_pct}%</div>
+            <div class="prod-sub">${fmtKg(m.total_stocked_kg)} kg × ${fmtNum(b.purchase_price_uzs)} UZS · ${t("switchLabel")}: ${m.switch_point_pct}%</div>
           </div>
           <span class="status-pill ${m.status}">${statusText}</span>
         </div>
